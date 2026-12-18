@@ -1,0 +1,15 @@
+{
+	"name": "SG 20XX",
+	"version": "2.0.0",
+	"build": "1208",
+	"commit": "5f7de3f",
+	"date": "2026-12-18T16:09:04.015Z",
+	"id": "2.0.0-demo-1208-5f7de3f",
+	"label": "Bản chơi thử · v2.0.0 · bản dựng 1208 · 5f7de3f",
+	"demo": true,
+	"files": 7043,
+	"bytes": 31314495,
+	"firstLoad": 20710753,
+	"later": 6835,
+	"laterBytes": 10279148
+}
