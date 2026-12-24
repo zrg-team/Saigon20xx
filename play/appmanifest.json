@@ -1,7 +1,7 @@
 {
 	"name": "SG 20XX",
 	"short_name": "SG 20XX",
-	"description": "Open-world sandbox set in Saigon, Vietnam in the 2000s.",
+	"description": "Open-world sandbox set in SG, Vietnam in the 2000s.",
 	"start_url": "index.html",
 	"display": "fullscreen",
 	"orientation": "portrait",
