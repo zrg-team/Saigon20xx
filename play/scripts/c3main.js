@@ -1,3 +1,3 @@
 import "./c3runtime.js";
 import "./objRefTable.js";
-import "./game-f0d2ee5f88824296.js";
+import "./game-8e2d8674e85aaf33.js";

@@ -1,15 +1,15 @@
 {
 	"name": "SG 20XX",
 	"version": "2.0.1",
-	"build": "1271",
-	"commit": "1334b39",
-	"date": "2026-12-25T10:47:35.271Z",
-	"id": "2.0.1-demo-1271-1334b39",
-	"label": "Bản chơi thử · v2.0.1 · bản dựng 1271 · 1334b39",
+	"build": "1273",
+	"commit": "52c501f",
+	"date": "2026-12-25T12:07:55.998Z",
+	"id": "2.0.1-demo-1273-52c501f",
+	"label": "Bản chơi thử · v2.0.1 · bản dựng 1273 · 52c501f",
 	"demo": true,
 	"files": 7225,
-	"bytes": 32877383,
-	"firstLoad": 21542251,
+	"bytes": 32890090,
+	"firstLoad": 21554958,
 	"later": 7012,
 	"laterBytes": 11010542
 }
